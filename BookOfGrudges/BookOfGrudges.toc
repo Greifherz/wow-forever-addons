@@ -1,0 +1,11 @@
+## Interface: 16001
+## Title: Book of Grudges
+## Notes: A guild-shared record of players who wronged you, shown on their tooltip.
+## Author: lorthan
+## Version: 0.1.1
+## SavedVariables: BookOfGrudgesDB
+
+Core.lua
+Sync.lua
+Tooltip.lua
+UI.lua
