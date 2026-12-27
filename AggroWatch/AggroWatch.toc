@@ -1,0 +1,14 @@
+## Interface: 16001
+## Title: AggroWatch
+## Notes: Threat on every mob you're fighting, in a window and under each nameplate. Tanking: how close the next player is to pulling it, and which mobs another tank has. Otherwise: how close you are to pulling it.
+## Author: lorthan
+## Version: 0.5.2
+## SavedVariables: AggroWatchDB
+
+Util.lua
+Threat.lua
+Log.lua
+Bar.lua
+Display.lua
+Plates.lua
+Main.lua
